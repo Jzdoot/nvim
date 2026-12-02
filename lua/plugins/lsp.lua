@@ -20,17 +20,17 @@ return {
 				config = function()
 					require("mason").setup()
 					require("mason-lspconfig").setup {
-						ensure_installed = { "lua_ls", "bashls", "jsonls", "jdtls" },
+						ensure_installed = { "lua-language-server", "bash-language-server", "jsonls", "jdtls" },
 					}
 				end
 			}
 		},
 		config = function()
 			local capabilities = require('cmp_nvim_lsp').default_capabilities()
-			vim.lsp.config('lua_ls', {
+			vim.lsp.config('lua-language-server', {
 				capabilities = capabilities
 			})
-			vim.lsp.config('bashls', {
+			vim.lsp.config('bash-language-server', {
 				capabilities = capabilities
 			})
 			vim.lsp.config('jsonls', {

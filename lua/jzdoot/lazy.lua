@@ -19,7 +19,7 @@ require("lazy").setup({
 	spec = {
 		{ "ap/vim-css-color" },
 		{ "nvim-lua/plenary.nvim" },
-		{ "wakatime/vim-wakatime" },
+		-- { "wakatime/vim-wakatime" },
 		{ "kyazdani42/nvim-web-devicons" },
 		{ import = "plugins" },
 	},
